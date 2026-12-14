@@ -6,75 +6,69 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=700&lines=Shipping+full-stack+%2B+AI+at+Totient;Building+OptiBlink;Teaching+machines+to+see+with+OpenCV;Ask+me+about+Python" alt="typing" />
 </a>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&lines=%3E_SELECT+A+MODULE+TO+EXPAND;%3E_SYSTEM+ONLINE+%E2%9C%93" alt="menu" />
-
 </div>
 
-<br/>
+---
 
-<div align="center">
+### 🧭 Pick a door
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**💼 Now**
+Software Engineer at Totient Business Solutions, MarTech. Full-stack and AI features for marketing products.
+
+</td>
+<td width="50%" valign="top">
+
+**🚀 Building**
+OptiBlink, a work in progress. Details are coming soon.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🛠️ Stack**
+Python · Java · C/C++ · JavaScript · React · Golang · MySQL · PyTorch · OpenCV
+
+</td>
+<td width="50%" valign="top">
+
+**🎯 Ask me about**
+Python, REST APIs, and wiring AI models into real products.
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary><img src="https://img.shields.io/badge/01-WORK-00F0FF?style=for-the-badge&labelColor=0A0F1F&logo=briefcase&logoColor=00F0FF" alt="work"/></summary>
+<summary><b>📖 Expand: the longer version</b></summary>
 
-<br/>
-
-🏢 **Software Engineer @ Totient Business Solutions**, MarTech
-🧩 Full-stack and AI features for marketing products
-📄 Started after graduating in May 2026
+- 📄 Started at Totient after graduating in May 2026
+- 🖥️ Web: React · Bootstrap · Flutter
+- 🔌 Backend: Golang · REST APIs
+- 🤖 AI: Model integration · PyTorch · OpenCV
+- 🐍 Python: scripts, tooling, and the occasional clever one-liner
 
 </details>
 
 <details>
-<summary><img src="https://img.shields.io/badge/02-BUILDS-FF00E5?style=for-the-badge&labelColor=0A0F1F&logo=rocket&logoColor=FF00E5" alt="builds"/></summary>
-
-<br/>
-
-🚀 **OptiBlink**: work in progress. Details are coming soon.
-
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/03-STACK-39FF14?style=for-the-badge&labelColor=0A0F1F&logo=stackshare&logoColor=39FF14" alt="stack"/></summary>
-
-<br/>
-
-**Languages:** Python · Java · C/C++ · JavaScript · HTML · CSS
-**Web:** React · Bootstrap · Flutter
-**Backend:** Golang · REST APIs
-**Data:** MySQL
-**AI:** Model integration · PyTorch · OpenCV
-
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/04-ASK_ME-FFB800?style=for-the-badge&labelColor=0A0F1F&logo=python&logoColor=FFB800" alt="ask"/></summary>
-
-<br/>
-
-🐍 **Python**: scripts, tooling, and the occasional clever one-liner
-🔌 **REST APIs** and wiring AI models into real products
-🧩 **Breaking down messy problems** into something you can ship
-
-</details>
-
-<details>
-<summary><img src="https://img.shields.io/badge/05-CONTACT-00F0FF?style=for-the-badge&labelColor=0A0F1F&logo=gmail&logoColor=00F0FF" alt="contact"/></summary>
-
-<br/>
+<summary><b>📫 Say hi</b></summary>
 
 📧 **ameenmj2@gmail.com**
 📸 instagram.com/_ameenmj_
 
 </details>
 
-</div>
-
 ---
 
 <div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ameen90913&theme=onedark&column=4&margin-w=12&margin-h=12" alt="trophies" />
+
+<br/><br/>
 
 <sub>Fun fact: I touch grass ✌🏻</sub>
 
