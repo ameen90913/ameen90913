@@ -6,30 +6,40 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=700&lines=Shipping+full-stack+%2B+AI+at+Totient;Building+OptiBlink;Teaching+machines+to+see+with+OpenCV;Ask+me+about+Python" alt="typing" />
 </a>
 
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=2500&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&lines=%3E_SELECT+A+MODULE+TO+EXPAND;%3E_SYSTEM+ONLINE+%E2%9C%93" alt="menu" />
+
 </div>
 
----
+<br/>
 
-### 🧭 Pick a door
+<div align="center">
 
 <details>
-<summary><b>💼 What I'm doing now</b></summary>
+<summary><img src="https://img.shields.io/badge/01-WORK-00F0FF?style=for-the-badge&labelColor=0A0F1F&logo=briefcase&logoColor=00F0FF" alt="work"/></summary>
 
-- 🏢 **Software Engineer at Totient Business Solutions**, working in MarTech
-- 🧩 Building **full-stack and AI features** for marketing products
-- 📄 Recently started at Totient after graduating in May 2026
+<br/>
+
+🏢 **Software Engineer @ Totient Business Solutions**, MarTech
+🧩 Full-stack and AI features for marketing products
+📄 Started after graduating in May 2026
 
 </details>
 
 <details>
-<summary><b>🚀 Side projects</b></summary>
+<summary><img src="https://img.shields.io/badge/02-BUILDS-FF00E5?style=for-the-badge&labelColor=0A0F1F&logo=rocket&logoColor=FF00E5" alt="builds"/></summary>
 
-**OptiBlink**: work in progress. Details are coming soon.
+<br/>
+
+🚀 **OptiBlink**: work in progress. Details are coming soon.
 
 </details>
 
 <details>
-<summary><b>🛠️ My stack</b></summary>
+<summary><img src="https://img.shields.io/badge/03-STACK-39FF14?style=for-the-badge&labelColor=0A0F1F&logo=stackshare&logoColor=39FF14" alt="stack"/></summary>
+
+<br/>
 
 **Languages:** Python · Java · C/C++ · JavaScript · HTML · CSS
 **Web:** React · Bootstrap · Flutter
@@ -40,21 +50,27 @@
 </details>
 
 <details>
-<summary><b>🎯 Ask me about...</b></summary>
+<summary><img src="https://img.shields.io/badge/04-ASK_ME-FFB800?style=for-the-badge&labelColor=0A0F1F&logo=python&logoColor=FFB800" alt="ask"/></summary>
 
-- 🐍 **Python**: scripts, tooling, and the occasional clever one-liner
-- 🔌 **REST APIs** and wiring AI models into real products
-- 🧩 **Breaking down messy problems** into something you can ship
+<br/>
+
+🐍 **Python**: scripts, tooling, and the occasional clever one-liner
+🔌 **REST APIs** and wiring AI models into real products
+🧩 **Breaking down messy problems** into something you can ship
 
 </details>
 
 <details>
-<summary><b>📫 Say hi</b></summary>
+<summary><img src="https://img.shields.io/badge/05-CONTACT-00F0FF?style=for-the-badge&labelColor=0A0F1F&logo=gmail&logoColor=00F0FF" alt="contact"/></summary>
+
+<br/>
 
 📧 **ameenmj2@gmail.com**
 📸 instagram.com/_ameenmj_
 
 </details>
+
+</div>
 
 ---
 
