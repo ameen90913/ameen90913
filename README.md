@@ -1,30 +1,67 @@
-<h1 align="center">Hi 👋, I'm Ameen Muhammed Jumah</h1>
-<h3 align="center">Typing Away...</h3>
-<img align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:1358/1*VMmvImch6VU5pc2VktY1uw.gif">
+<div align="center">
 
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e75b6&height=200&section=header&text=Ameen%20Muhammed%20Jumah&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Full-stack%20%2B%20AI%2FML&descAlignY=58&descAlign=50)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ameen90913&label=Profile%20views&color=0e75b6&style=flat" alt="ameen90913" /> </p>
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=700&lines=Shipping+full-stack+%2B+AI+at+Totient;Building+OptiBlink;Teaching+machines+to+see+with+OpenCV;Ask+me+about+Python" alt="typing" />
+</a>
 
-- 🔭 I’m currently working on **OptiBlink**
+</div>
 
-- 🌱 I’m currently learning **OpenCV, PyTorch**
+---
 
-- 💬 Ask me about **Python**
+### 🧭 Pick a door
 
-- 📫 How to reach me: **ameenmj2@gmail.com**
+<details>
+<summary><b>💼 What I'm doing now</b></summary>
 
-- ⚡ Fun fact about me **I touch grass ✌🏻**
+- 🏢 **Software Engineer at Totient Business Solutions**, working in MarTech
+- 🧩 Building **full-stack and AI features** for marketing products
+- 📄 Recently started at Totient after graduating in May 2026
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/_ameenmj_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_ameenmj_" height="30" width="40" /></a>
-</p>
+</details>
 
-<h3 align="left">Languages and Tools:</h3>
-<a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </p>
+<details>
+<summary><b>🚀 Side projects</b></summary>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ameen90913&show_icons=true&locale=en&layout=compact" alt="ameen90913" /></p>
+**OptiBlink**: work in progress. Details are coming soon.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ameen90913&show_icons=true&locale=en" alt="ameen90913" /></p>
+</details>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ameen90913&" alt="ameen90913" /></p>
+<details>
+<summary><b>🛠️ My stack</b></summary>
+
+**Languages:** Python · Java · C/C++ · JavaScript · HTML · CSS
+**Web:** React · Bootstrap · Flutter
+**Backend:** Golang · REST APIs
+**Data:** MySQL
+**AI:** Model integration · PyTorch · OpenCV
+
+</details>
+
+<details>
+<summary><b>🎯 Ask me about...</b></summary>
+
+- 🐍 **Python**: scripts, tooling, and the occasional clever one-liner
+- 🔌 **REST APIs** and wiring AI models into real products
+- 🧩 **Breaking down messy problems** into something you can ship
+
+</details>
+
+<details>
+<summary><b>📫 Say hi</b></summary>
+
+📧 **ameenmj2@gmail.com**
+📸 instagram.com/_ameenmj_
+
+</details>
+
+---
+
+<div align="center">
+
+<sub>Fun fact: I touch grass ✌🏻</sub>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:0f172a&height=100&section=footer)
+
+</div>
